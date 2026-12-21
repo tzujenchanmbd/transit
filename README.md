@@ -4,7 +4,7 @@ The General Transit Feed Specification (GTFS) is an [Open Standard](https://www.
 [Read more about GTFS](https://gtfs.org/)
 
 ## Stay Up-to-Date on GTFS Developments
-Follow the discussions on [Github](https://github.com/MobilityData/transit/issues) and [Slack](https://share.mobilitydata.org/slack) for the latest developments on GTFS. 
+Follow the discussions on [Github](https://github.com/MobilityData/gtfs/issues) and [Slack](https://share.mobilitydata.org/slack) for the latest developments on GTFS. 
 
 For updates on GTFS datasets from around the world, join our Mobility Database mailing list by signing up for a free account on  [MobilityDatabase.org](https://mobilitydatabase.org/)
 
@@ -18,7 +18,7 @@ GTFS relies on community contributions. If there are updates and news you want t
 
 ### Contribute to GTFS and join the Community
 
-- [Learn how you can contribute to GTFS Development](https://github.com/MobilityData/transit/blob/master/CONTRIBUTING.md)
+- [Learn how you can contribute to GTFS Development](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md)
 - Join [__Slack__](https://share.mobilitydata.org/slack) and introduce yourself to the community.
 - Join [__GTFS Changes__](https://groups.google.com/g/gtfs-changes) and [__GTFS Realtime__](https://groups.google.com/g/gtfs-realtime) Google Groups to stay informed on development.
 
